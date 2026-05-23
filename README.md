@@ -2,9 +2,19 @@
 
 Repositório de aprendizado para explorar o Claude Code.
 
+## Requisitos
+
+- [Claude Code](https://claude.ai/code) instalado
+- Conta na [Anthropic](https://www.anthropic.com/)
+
 ## Como usar
 
-Clone o repositório e siga os exemplos na pasta `exemplos/`.
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/lesligiali/ClaudeCurso.git
+   cd ClaudeCurso
+   ```
+2. Siga os exemplos na pasta `exemplos/`.
 
 ## Contribuindo
 
